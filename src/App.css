@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.page {
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #020617, #0f172a);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.content {
+  text-align: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.heart-gif {
+  width: 140px;
+  margin-top: 80px;
+}
+
+h1 {
+  color: white;
+  margin: 30px 0;
+  font-size: 2.5rem;
+}
+
+.yes-btn {
+  background: #22c55e;
+  color: white;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  margin-right: 20px;
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.5);
+  transition: transform 0.2s ease;
+}
+
+.yes-btn:hover {
+  transform: scale(1.1);
+}
+
+.no-btn {
+  position: absolute;
+  background: #ef4444;
+  color: white;
+  padding: 14px 32px;
+  font-size: 18px;
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.08s linear; /* VERY FAST */
+}
+
+.success-text {
+  color: #22c55e;
+  font-size: 2.2rem;
+  margin-top: 40px;
+}
